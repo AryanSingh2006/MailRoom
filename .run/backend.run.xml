@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="backend" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.mailroom.MailroomApplication" />
+    <module name="mailroom" />
+    <option name="VM_PARAMETERS" value="-Duser.timezone=Asia/Kolkata" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
