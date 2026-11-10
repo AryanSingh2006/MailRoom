@@ -28,7 +28,7 @@ public class SourceRegistry {
         log.info("Loaded sources: {}", sources.keySet());   // IDs only, never secrets
     }
 
-    //Finds the webhook source by its ID and then returns it/
+    //Finds the webhook source by its ID and then returns it
     public Optional<SourcesProperties.Source> find(String sourceId) {
         return Optional.ofNullable(sources.get(sourceId));  // empty -> 404
     }

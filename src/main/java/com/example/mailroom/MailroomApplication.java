@@ -10,6 +10,8 @@ public class MailroomApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(MailroomApplication.class, args);
+
 	}
 
 }
+

@@ -44,13 +44,13 @@ public class Event {
     @Column(nullable = false, updatable = false)
     private Instant receivedAt;
 
-    public Event(String sourceId, String providerEventId, String eventType, String body, Map<String, String> headers) {
+    public Event(String sourceId, String providerEventId, String eventType, String body, Map<String, String> headers, Instant receivedAt) {
         this.sourceId = sourceId;
         this.providerEventId = providerEventId;
         this.eventType = eventType;
         this.body = body;
         this.headers = headers;
         this.receivedAt = Instant.now();
+        this.state = EventState.WAITING;
     }
-
 }
